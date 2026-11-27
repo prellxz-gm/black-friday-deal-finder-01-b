@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealRank — Black Friday 2026, ranked by Deal Score</title>
+<meta name="description" content="38 real Black Friday 2026 deals, each checked on 27 Nov 2026, ranked by a Deal Score measured against the typical 42% Black Friday markdown, with cross-store price comparisons.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Black Friday &middot; Friday 27 November 2026</p>
+  <h1>DealRank</h1>
+  <p class="tagline">Not a list. A ranking. Every deal scored against what Black Friday usually cuts — so the real bargains float to the top.</p>
+  <p class="fresh-line" id="checked-line">All prices checked 27 Nov 2026.</p>
+</header>
+
+<section class="legend" aria-label="How the verdicts work">
+  <h2>How to read a verdict</h2>
+  <p id="baseline"></p>
+  <ul id="tiers"></ul>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <label>Search <input id="q" type="search" placeholder="Try &quot;headphones&quot; or &quot;vacuum&quot;" autocomplete="off"></label>
+  <label>Category
+    <select id="cat"></select>
+  </label>
+  <label>Store
+    <select id="store"></select>
+  </label>
+  <label>At least
+    <select id="min">
+      <option value="0">Any discount</option>
+      <option value="30">30% off</option>
+      <option value="40">40% off</option>
+      <option value="50">50% off</option>
+      <option value="60">60% off</option>
+    </select>
+  </label>
+  <label>Sort by
+    <select id="sort"></select>
+  </label>
+</section>
+
+<main>
+  <section id="top10-section" aria-label="Top 10 deals by Deal Score">
+    <h2>Top 10 by Deal Score</h2>
+    <ol id="top10" class="leaderboard"></ol>
+  </section>
+
+  <section id="compare-section" aria-label="Same product, compared across stores">
+    <h2 id="compare-heading">Same product, compared across stores</h2>
+    <p class="section-note">Three products we priced at more than one store on 27 Nov 2026. The cheapest row is marked.</p>
+    <div id="compare"></div>
+  </section>
+
+  <section id="board-section" aria-label="All deals, best score first">
+    <h2>All deals, best score first</h2>
+    <p class="section-note" id="count"></p>
+    <p id="empty" class="empty" hidden>No deals match those filters. Loosen the discount or clear the search.</p>
+    <div id="board" class="board"></div>
+  </section>
+</main>
+
+<footer>
+  <h2>How the Deal Score works</h2>
+  <p>Score = depth (up to 55, from the discount itself) + edge (up to 20, only for beating the 42% baseline) + dollars saved (up to 15) + 5 if a source calls it a lowest-ever price. Capped at 100. Every card shows its parts, so you can check the maths.</p>
+  <p>Each deal lists its store, sale price, usual price, discount, a link to the product at that store, when its price was checked (UTC), and the source that named the price. Prices were read at the store or in a deals source that names the store, on 27 Nov 2026. Prices can change; check the price at checkout before you buy.</p>
+  <p>DealRank is an independent ranking. It is not affiliated with Amazon, Best Buy, Walmart, Target, Newegg, or HexClad.</p>
+</footer>
+</body>
+</html>
